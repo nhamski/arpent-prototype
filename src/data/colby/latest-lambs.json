@@ -1,55 +1,63 @@
 {
   "source": "Colby Livestock Auction — operator-maintained weekly report",
-  "weekEnding": "2026-11-12",
-  "yearAgoTarget": "2025-11-12",
+  "weekEnding": "2026-11-19",
+  "yearAgoTarget": "2025-11-19",
   "unit": "$/cwt (range)",
   "lambs": [
     {
+      "low": 350,
+      "high": 425,
+      "mid": 387.5,
+      "weight": "20-39#",
+      "yearAgoMid": 390,
+      "changePct": -0.6
+    },
+    {
       "low": 340,
-      "high": 402,
-      "mid": 371,
+      "high": 405,
+      "mid": 372.5,
       "weight": "40-59#",
-      "yearAgoMid": 322,
-      "changePct": 15.2
+      "yearAgoMid": 353.5,
+      "changePct": 5.4
     },
     {
-      "low": 285,
-      "high": 380,
-      "mid": 332.5,
+      "low": 300,
+      "high": 402,
+      "mid": 351,
       "weight": "60-79#",
-      "yearAgoMid": 288.5,
-      "changePct": 15.3
+      "yearAgoMid": 322,
+      "changePct": 9
     },
     {
-      "low": 285,
-      "high": 325,
-      "mid": 305,
+      "low": 300,
+      "high": 360,
+      "mid": 330,
       "weight": "80-99#",
-      "yearAgoMid": 310,
-      "changePct": -1.6
+      "yearAgoMid": 212.5,
+      "changePct": 55.3
     },
     {
-      "low": 260,
-      "high": 300,
-      "mid": 280,
+      "low": 250,
+      "high": 307,
+      "mid": 278.5,
       "weight": "100+#",
-      "yearAgoMid": 227.5,
-      "changePct": 23.1
+      "yearAgoMid": 190,
+      "changePct": 46.6
     }
   ],
   "ewes": {
-    "low": 80,
+    "low": 130,
     "high": 170,
-    "mid": 125,
-    "yearAgoMid": 131,
-    "changePct": -4.6
+    "mid": 150,
+    "yearAgoMid": 135,
+    "changePct": 11.1
   },
   "rams": {
-    "low": 115,
+    "low": 105,
     "high": 160,
-    "mid": 137.5,
-    "yearAgoMid": 132.5,
-    "changePct": 3.8
+    "mid": 132.5,
+    "yearAgoMid": 129.5,
+    "changePct": 2.3
   },
   "slaughter12mo": {
     "weight": "100+#",
@@ -100,7 +108,7 @@
       },
       {
         "label": "Nov",
-        "avg": 275
+        "avg": 276.17
       }
     ]
   }
