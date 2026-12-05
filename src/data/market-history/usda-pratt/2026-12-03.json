@@ -1,0 +1,632 @@
+{
+  "source": "usda-pratt",
+  "label": "Winter Livestock, Pratt, KS — Weighted Average",
+  "week": "12/3/2026",
+  "weekEnding": "2026-12-03",
+  "capturedFrom": "https://www.ams.usda.gov/mnreports/ams_1891.pdf",
+  "rows": [
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 4,
+      "wtRange": "285",
+      "avgWt": 285,
+      "priceRange": "520.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 6,
+      "wtRange": "276",
+      "avgWt": 276,
+      "priceRange": "620.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 14,
+      "wtRange": "314-331",
+      "avgWt": 324,
+      "priceRange": "580.00-592.50"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 30,
+      "wtRange": "357-395",
+      "avgWt": 374,
+      "priceRange": "530.00-550.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 6,
+      "wtRange": "398",
+      "avgWt": 398,
+      "priceRange": "495.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 2,
+      "wtRange": "355",
+      "avgWt": 355,
+      "priceRange": "500.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 21,
+      "wtRange": "403-435",
+      "avgWt": 408,
+      "priceRange": "535.00-557.50"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 37,
+      "wtRange": "408",
+      "avgWt": 408,
+      "priceRange": "571.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 184,
+      "wtRange": "451-497",
+      "avgWt": 480,
+      "priceRange": "500.00-530.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 112,
+      "wtRange": "526-548",
+      "avgWt": 544,
+      "priceRange": "470.00-477.50"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 23,
+      "wtRange": "504-510",
+      "avgWt": 508,
+      "priceRange": "505.00-508.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 50,
+      "wtRange": "581-595",
+      "avgWt": 589,
+      "priceRange": "407.50-413.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 179,
+      "wtRange": "553-576",
+      "avgWt": 571,
+      "priceRange": "440.00-460.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 134,
+      "wtRange": "600-646",
+      "avgWt": 626,
+      "priceRange": "398.00-423.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 58,
+      "wtRange": "654-686",
+      "avgWt": 668,
+      "priceRange": "365.00-385.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 60,
+      "wtRange": "661",
+      "avgWt": 661,
+      "priceRange": "405.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 66,
+      "wtRange": "713-744",
+      "avgWt": 726,
+      "priceRange": "324.00-349.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 3,
+      "wtRange": "702",
+      "avgWt": 702,
+      "priceRange": "370.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 99,
+      "wtRange": "750-798",
+      "avgWt": 775,
+      "priceRange": "311.00-327.50"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 115,
+      "wtRange": "817-845",
+      "avgWt": 830,
+      "priceRange": "310.00-330.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 166,
+      "wtRange": "853-893",
+      "avgWt": 876,
+      "priceRange": "310.25-321.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 54,
+      "wtRange": "869",
+      "avgWt": 869,
+      "priceRange": "335.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 134,
+      "wtRange": "910-928",
+      "avgWt": 917,
+      "priceRange": "303.50-319.25"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 217,
+      "wtRange": "915-924",
+      "avgWt": 920,
+      "priceRange": "326.75-330.50"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 28,
+      "wtRange": "961-973",
+      "avgWt": 970,
+      "priceRange": "290.00-306.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1",
+      "head": 249,
+      "wtRange": "958-986",
+      "avgWt": 977,
+      "priceRange": "320.50-327.50"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 5,
+      "wtRange": "384",
+      "avgWt": 384,
+      "priceRange": "500.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 23,
+      "wtRange": "417-438",
+      "avgWt": 429,
+      "priceRange": "480.00-516.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 37,
+      "wtRange": "455-496",
+      "avgWt": 477,
+      "priceRange": "440.00-477.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 38,
+      "wtRange": "506-537",
+      "avgWt": 512,
+      "priceRange": "352.50-465.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 27,
+      "wtRange": "550-589",
+      "avgWt": 577,
+      "priceRange": "360.00-402.50"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 73,
+      "wtRange": "610-647",
+      "avgWt": 638,
+      "priceRange": "366.00-395.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 41,
+      "wtRange": "655-698",
+      "avgWt": 685,
+      "priceRange": "309.00-350.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 17,
+      "wtRange": "703-710",
+      "avgWt": 709,
+      "priceRange": "311.00-318.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 8,
+      "wtRange": "755-798",
+      "avgWt": 778,
+      "priceRange": "291.00-308.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 4,
+      "wtRange": "823-825",
+      "avgWt": 824,
+      "priceRange": "286.00-298.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 74,
+      "wtRange": "865-898",
+      "avgWt": 866,
+      "priceRange": "278.00-297.00"
+    },
+    {
+      "section": "STEERS Medium and Large 1-2",
+      "head": 2,
+      "wtRange": "978",
+      "avgWt": 978,
+      "priceRange": "275.00"
+    },
+    {
+      "section": "STEERS Large 1",
+      "head": 2,
+      "wtRange": "1020",
+      "avgWt": 1020,
+      "priceRange": "251.00"
+    },
+    {
+      "section": "STEERS Large 1",
+      "head": 6,
+      "wtRange": "1075-1090",
+      "avgWt": 1083,
+      "priceRange": "261.00-268.00"
+    },
+    {
+      "section": "STEERS Large 1",
+      "head": 10,
+      "wtRange": "1135",
+      "avgWt": 1135,
+      "priceRange": "282.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 28,
+      "wtRange": "308-337",
+      "avgWt": 322,
+      "priceRange": "550.00-585.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 6,
+      "wtRange": "382",
+      "avgWt": 382,
+      "priceRange": "480.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 34,
+      "wtRange": "358-395",
+      "avgWt": 370,
+      "priceRange": "510.00-527.50"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 3,
+      "wtRange": "358",
+      "avgWt": 358,
+      "priceRange": "445.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 46,
+      "wtRange": "409-433",
+      "avgWt": 428,
+      "priceRange": "450.00-462.50"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 46,
+      "wtRange": "403",
+      "avgWt": 403,
+      "priceRange": "505.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 87,
+      "wtRange": "457-495",
+      "avgWt": 483,
+      "priceRange": "417.50-440.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 65,
+      "wtRange": "469",
+      "avgWt": 469,
+      "priceRange": "467.50"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 44,
+      "wtRange": "500-542",
+      "avgWt": 525,
+      "priceRange": "411.00-430.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 14,
+      "wtRange": "507",
+      "avgWt": 507,
+      "priceRange": "447.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 40,
+      "wtRange": "567-595",
+      "avgWt": 585,
+      "priceRange": "360.00-377.50"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 78,
+      "wtRange": "603-647",
+      "avgWt": 622,
+      "priceRange": "327.00-354.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 13,
+      "wtRange": "614",
+      "avgWt": 614,
+      "priceRange": "358.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 103,
+      "wtRange": "651-699",
+      "avgWt": 675,
+      "priceRange": "312.50-337.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 47,
+      "wtRange": "683",
+      "avgWt": 683,
+      "priceRange": "367.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 44,
+      "wtRange": "700-735",
+      "avgWt": 730,
+      "priceRange": "310.00-327.50"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 19,
+      "wtRange": "755-773",
+      "avgWt": 765,
+      "priceRange": "290.00-298.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 5,
+      "wtRange": "767-798",
+      "avgWt": 779,
+      "priceRange": "324.00-325.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 84,
+      "wtRange": "823-842",
+      "avgWt": 832,
+      "priceRange": "289.00-304.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 6,
+      "wtRange": "863-874",
+      "avgWt": 870,
+      "priceRange": "288.00-305.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 69,
+      "wtRange": "928",
+      "avgWt": 928,
+      "priceRange": "285.95"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1",
+      "head": 71,
+      "wtRange": "965-995",
+      "avgWt": 994,
+      "priceRange": "270.50-284.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1-2",
+      "head": 4,
+      "wtRange": "399",
+      "avgWt": 399,
+      "priceRange": "457.50"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1-2",
+      "head": 3,
+      "wtRange": "400",
+      "avgWt": 400,
+      "priceRange": "435.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1-2",
+      "head": 13,
+      "wtRange": "495-497",
+      "avgWt": 496,
+      "priceRange": "320.00-395.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1-2",
+      "head": 66,
+      "wtRange": "510-539",
+      "avgWt": 522,
+      "priceRange": "330.00-395.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1-2",
+      "head": 30,
+      "wtRange": "565-588",
+      "avgWt": 578,
+      "priceRange": "310.00-342.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1-2",
+      "head": 9,
+      "wtRange": "613-623",
+      "avgWt": 620,
+      "priceRange": "322.00-324.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1-2",
+      "head": 3,
+      "wtRange": "695",
+      "avgWt": 695,
+      "priceRange": "272.00"
+    },
+    {
+      "section": "HEIFERS Medium and Large 1-2",
+      "head": 3,
+      "wtRange": "750-773",
+      "avgWt": 765,
+      "priceRange": "279.00-280.00"
+    },
+    {
+      "section": "HEIFERS Large 1",
+      "head": 4,
+      "wtRange": "1025-1043",
+      "avgWt": 1039,
+      "priceRange": "267.00-269.00"
+    },
+    {
+      "section": "HEIFERS Large 1",
+      "head": 3,
+      "wtRange": "1223",
+      "avgWt": 1223,
+      "priceRange": "230.00"
+    },
+    {
+      "section": "BULLS Medium and Large 1",
+      "head": 3,
+      "wtRange": "382",
+      "avgWt": 382,
+      "priceRange": "520.00"
+    },
+    {
+      "section": "BULLS Medium and Large 1",
+      "head": 10,
+      "wtRange": "426-447",
+      "avgWt": 432,
+      "priceRange": "402.50-410.00"
+    },
+    {
+      "section": "BULLS Medium and Large 1",
+      "head": 9,
+      "wtRange": "450-463",
+      "avgWt": 454,
+      "priceRange": "375.00-424.00"
+    },
+    {
+      "section": "BULLS Medium and Large 1",
+      "head": 16,
+      "wtRange": "511-538",
+      "avgWt": 523,
+      "priceRange": "367.00-395.00"
+    },
+    {
+      "section": "BULLS Medium and Large 1",
+      "head": 7,
+      "wtRange": "590",
+      "avgWt": 590,
+      "priceRange": "342.00"
+    },
+    {
+      "section": "BULLS Medium and Large 1",
+      "head": 2,
+      "wtRange": "860",
+      "avgWt": 860,
+      "priceRange": "241.00"
+    },
+    {
+      "section": "COWS Breaker 75-80%",
+      "head": 94,
+      "wtRange": "1025-2035",
+      "avgWt": 1309,
+      "priceRange": "130.00-139.00"
+    },
+    {
+      "section": "COWS Breaker 75-80%",
+      "head": 20,
+      "wtRange": "905-1340",
+      "avgWt": 1099,
+      "priceRange": "174.00-235.00"
+    },
+    {
+      "section": "COWS Breaker 75-80%",
+      "head": 28,
+      "wtRange": "1205-1715",
+      "avgWt": 1359,
+      "priceRange": "140.00-149.00"
+    },
+    {
+      "section": "COWS Boner 80-85%",
+      "head": 42,
+      "wtRange": "1076-1565",
+      "avgWt": 1203,
+      "priceRange": "120.00-129.00"
+    },
+    {
+      "section": "COWS Lean 85-90%",
+      "head": 97,
+      "wtRange": "1020-1485",
+      "avgWt": 1160,
+      "priceRange": "100.00-119.00"
+    },
+    {
+      "section": "COWS Lean 85-90%",
+      "head": 6,
+      "wtRange": "915-990",
+      "avgWt": 933,
+      "priceRange": "102.00-110.00"
+    },
+    {
+      "section": "BULLS 1-2",
+      "head": 11,
+      "wtRange": "1443-2240",
+      "avgWt": 1683,
+      "priceRange": "163.00-174.00"
+    },
+    {
+      "section": "BULLS 1-2",
+      "head": 6,
+      "wtRange": "953-1090",
+      "avgWt": 1015,
+      "priceRange": "200.00-235.00"
+    },
+    {
+      "section": "BULLS 1-2",
+      "head": 8,
+      "wtRange": "1045-1890",
+      "avgWt": 1558,
+      "priceRange": "176.00-187.00"
+    },
+    {
+      "section": "BULLS 1-2",
+      "head": 2,
+      "wtRange": "1060-1615",
+      "avgWt": 1338,
+      "priceRange": "152.00-161.00"
+    }
+  ]
+}
