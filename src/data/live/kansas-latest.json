@@ -1,78 +1,78 @@
 {
   "source": "USDA AMS report 1895 — Kansas Weekly Cattle Auction Summary (Dodge City, Pratt, Salina)",
   "region": "Kansas",
-  "weekEnding": "2026-11-21",
+  "weekEnding": "2026-12-05",
   "note": "Latest weekly weighted-average auction prices, with a trailing-12-month average for the seasonal comparison. Public domain (USDA). Refreshed daily by the live-price GitHub Action.",
   "prices": [
     {
       "sex": "steer",
       "weightClass": "400-500 lb",
-      "pricePerCwt": 509.22,
-      "headCount": 340,
-      "trailing12moAvg": 528.63
+      "pricePerCwt": 525.02,
+      "headCount": 419,
+      "trailing12moAvg": 529.48
     },
     {
       "sex": "steer",
       "weightClass": "500-600 lb",
-      "pricePerCwt": 440.89,
-      "headCount": 460,
-      "trailing12moAvg": 469.18
+      "pricePerCwt": 456.31,
+      "headCount": 984,
+      "trailing12moAvg": 469.22
     },
     {
       "sex": "steer",
       "weightClass": "600-700 lb",
-      "pricePerCwt": 386.9,
-      "headCount": 661,
-      "trailing12moAvg": 414.5
+      "pricePerCwt": 399.39,
+      "headCount": 1286,
+      "trailing12moAvg": 414.56
     },
     {
       "sex": "steer",
       "weightClass": "700-800 lb",
-      "pricePerCwt": 354.07,
-      "headCount": 549,
-      "trailing12moAvg": 374.53
+      "pricePerCwt": 347.88,
+      "headCount": 857,
+      "trailing12moAvg": 374.22
     },
     {
       "sex": "steer",
       "weightClass": "800-900 lb",
-      "pricePerCwt": 335.48,
-      "headCount": 477,
-      "trailing12moAvg": 351.87
+      "pricePerCwt": 330.01,
+      "headCount": 1179,
+      "trailing12moAvg": 351.55
     },
     {
       "sex": "heifer",
       "weightClass": "400-500 lb",
-      "pricePerCwt": 449.73,
-      "headCount": 221,
-      "trailing12moAvg": 468.52
+      "pricePerCwt": 460.74,
+      "headCount": 559,
+      "trailing12moAvg": 469.67
     },
     {
       "sex": "heifer",
       "weightClass": "500-600 lb",
-      "pricePerCwt": 387.57,
-      "headCount": 422,
-      "trailing12moAvg": 416.1
+      "pricePerCwt": 397.06,
+      "headCount": 613,
+      "trailing12moAvg": 416.16
     },
     {
       "sex": "heifer",
       "weightClass": "600-700 lb",
-      "pricePerCwt": 352.2,
-      "headCount": 434,
-      "trailing12moAvg": 372.53
+      "pricePerCwt": 348.36,
+      "headCount": 1011,
+      "trailing12moAvg": 372.33
     },
     {
       "sex": "heifer",
       "weightClass": "700-800 lb",
-      "pricePerCwt": 325.29,
-      "headCount": 359,
-      "trailing12moAvg": 343.59
+      "pricePerCwt": 322.72,
+      "headCount": 456,
+      "trailing12moAvg": 343.84
     },
     {
       "sex": "heifer",
       "weightClass": "800-900 lb",
-      "pricePerCwt": 315.12,
-      "headCount": 686,
-      "trailing12moAvg": 323.94
+      "pricePerCwt": 305.78,
+      "headCount": 478,
+      "trailing12moAvg": 323.83
     }
   ]
 }
