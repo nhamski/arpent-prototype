@@ -6,10 +6,10 @@
     {
       "region": "Fort Collins, CO",
       "slug": 1899,
-      "weekEnding": "2026-12-02",
-      "pricePerCwt": 321.88,
-      "headCount": 805,
-      "trailing12moAvg": 320.61
+      "weekEnding": "2026-12-09",
+      "pricePerCwt": 341.75,
+      "headCount": 179,
+      "trailing12moAvg": 320.58
     },
     {
       "region": "Missouri",
@@ -23,9 +23,9 @@
       "region": "San Angelo, TX",
       "slug": 2014,
       "weekEnding": "2026-12-08",
-      "pricePerCwt": 359.68,
-      "headCount": 1896,
-      "trailing12moAvg": 347.99
+      "pricePerCwt": 355.19,
+      "headCount": 2090,
+      "trailing12moAvg": 347.91
     }
   ]
 }
