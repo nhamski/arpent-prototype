@@ -16037,6 +16037,207 @@
           "mid": 387.5
         }
       ]
+    },
+    {
+      "weekEnding": "2026-12-03",
+      "prices": [
+        {
+          "category": "STRS",
+          "weight": "200-399#",
+          "low": 355,
+          "high": 427,
+          "mid": 391
+        },
+        {
+          "category": "STRS",
+          "weight": null,
+          "low": 1000,
+          "high": 1000,
+          "mid": 1000
+        },
+        {
+          "category": "HFRS",
+          "weight": "200-399#",
+          "low": 335,
+          "high": 445,
+          "mid": 390
+        },
+        {
+          "category": "HFRS",
+          "weight": null,
+          "low": 1000,
+          "high": 1000,
+          "mid": 1000
+        },
+        {
+          "category": "WT COWS",
+          "weight": null,
+          "low": 90,
+          "high": 110,
+          "mid": 100
+        },
+        {
+          "category": "WT BULLS",
+          "weight": null,
+          "low": 135,
+          "high": 155,
+          "mid": 145
+        },
+        {
+          "category": "FAT HOGS",
+          "weight": "150-350#",
+          "low": 46,
+          "high": 59,
+          "mid": 52.5
+        },
+        {
+          "category": "EWES",
+          "weight": null,
+          "low": 100,
+          "high": 260,
+          "mid": 180
+        },
+        {
+          "category": "RAMS",
+          "weight": null,
+          "low": 120,
+          "high": 175,
+          "mid": 147.5
+        },
+        {
+          "category": "LAMBS",
+          "weight": "20-39#",
+          "low": 480,
+          "high": 480,
+          "mid": 480
+        },
+        {
+          "category": "LAMBS",
+          "weight": "40-59#",
+          "low": 355,
+          "high": 445,
+          "mid": 400
+        },
+        {
+          "category": "LAMBS",
+          "weight": "60-79#",
+          "low": 300,
+          "high": 430,
+          "mid": 365
+        },
+        {
+          "category": "LAMBS",
+          "weight": "80-99#",
+          "low": 255,
+          "high": 340,
+          "mid": 297.5
+        },
+        {
+          "category": "LAMBS",
+          "weight": "100+#",
+          "low": 255,
+          "high": 312,
+          "mid": 283.5
+        },
+        {
+          "category": "BILLIES",
+          "weight": null,
+          "low": 190,
+          "high": 242,
+          "mid": 216
+        },
+        {
+          "category": "NANNIES",
+          "weight": null,
+          "low": 150,
+          "high": 235,
+          "mid": 192.5
+        },
+        {
+          "category": "KID GOATS",
+          "weight": "20-39#",
+          "low": 350,
+          "high": 475,
+          "mid": 412.5
+        },
+        {
+          "category": "KID GOATS",
+          "weight": "40-59#",
+          "low": 300,
+          "high": 480,
+          "mid": 390
+        },
+        {
+          "category": "KID GOATS",
+          "weight": "60-79#",
+          "low": 300,
+          "high": 420,
+          "mid": 360
+        },
+        {
+          "category": "KID GOATS",
+          "weight": "80-99#",
+          "low": 285,
+          "high": 350,
+          "mid": 317.5
+        },
+        {
+          "category": "KID GOATS",
+          "weight": "100+#",
+          "low": 275,
+          "high": 335,
+          "mid": 305
+        },
+        {
+          "category": "BRED COWS",
+          "weight": null,
+          "low": 1700,
+          "high": 2300,
+          "mid": 2000
+        },
+        {
+          "category": "FEEDER PIGS",
+          "weight": null,
+          "low": 10,
+          "high": 50,
+          "mid": 30
+        },
+        {
+          "category": "SOWS",
+          "weight": null,
+          "low": 50,
+          "high": 75,
+          "mid": 62.5
+        },
+        {
+          "category": "BABY LAMBS",
+          "weight": null,
+          "low": 50,
+          "high": 75,
+          "mid": 62.5
+        },
+        {
+          "category": "SHEEP FAMILIES",
+          "weight": null,
+          "low": 175,
+          "high": 200,
+          "mid": 187.5
+        },
+        {
+          "category": "BABY KID GOATS",
+          "weight": null,
+          "low": 40,
+          "high": 85,
+          "mid": 62.5
+        },
+        {
+          "category": "GOAT FAMILIES",
+          "weight": null,
+          "low": 105,
+          "high": 105,
+          "mid": 105
+        }
+      ]
     }
   ]
 }

@@ -1,71 +1,67 @@
 {
   "source": "Colby Livestock Auction — operator-maintained weekly report",
-  "weekEnding": "2026-11-19",
-  "yearAgoTarget": "2025-11-19",
+  "weekEnding": "2026-12-03",
+  "yearAgoTarget": "2025-12-03",
   "unit": "$/cwt (range)",
   "lambs": [
     {
-      "low": 350,
-      "high": 425,
-      "mid": 387.5,
+      "low": 480,
+      "high": 480,
+      "mid": 480,
       "weight": "20-39#",
-      "yearAgoMid": 390,
-      "changePct": -0.6
+      "yearAgoMid": 415,
+      "changePct": 15.7
     },
     {
-      "low": 340,
-      "high": 405,
-      "mid": 372.5,
+      "low": 355,
+      "high": 445,
+      "mid": 400,
       "weight": "40-59#",
-      "yearAgoMid": 353.5,
-      "changePct": 5.4
+      "yearAgoMid": 398.5,
+      "changePct": 0.4
     },
     {
       "low": 300,
-      "high": 402,
-      "mid": 351,
+      "high": 430,
+      "mid": 365,
       "weight": "60-79#",
-      "yearAgoMid": 322,
-      "changePct": 9
+      "yearAgoMid": 353.5,
+      "changePct": 3.3
     },
     {
-      "low": 300,
-      "high": 360,
-      "mid": 330,
+      "low": 255,
+      "high": 340,
+      "mid": 297.5,
       "weight": "80-99#",
-      "yearAgoMid": 212.5,
-      "changePct": 55.3
+      "yearAgoMid": 225,
+      "changePct": 32.2
     },
     {
-      "low": 250,
-      "high": 307,
-      "mid": 278.5,
+      "low": 255,
+      "high": 312,
+      "mid": 283.5,
       "weight": "100+#",
-      "yearAgoMid": 190,
-      "changePct": 46.6
+      "yearAgoMid": 241,
+      "changePct": 17.6
     }
   ],
   "ewes": {
-    "low": 130,
-    "high": 170,
-    "mid": 150,
-    "yearAgoMid": 135,
-    "changePct": 11.1
+    "low": 100,
+    "high": 260,
+    "mid": 180,
+    "yearAgoMid": 120,
+    "changePct": 50
   },
   "rams": {
-    "low": 105,
-    "high": 160,
-    "mid": 132.5,
-    "yearAgoMid": 129.5,
-    "changePct": 2.3
+    "low": 120,
+    "high": 175,
+    "mid": 147.5,
+    "yearAgoMid": 113.5,
+    "changePct": 30
   },
   "slaughter12mo": {
     "weight": "100+#",
     "months": [
-      {
-        "label": "Dec",
-        "avg": 216.17
-      },
       {
         "label": "Jan",
         "avg": 213.88
@@ -109,6 +105,10 @@
       {
         "label": "Nov",
         "avg": 276.17
+      },
+      {
+        "label": "Dec",
+        "avg": 283.5
       }
     ]
   }
