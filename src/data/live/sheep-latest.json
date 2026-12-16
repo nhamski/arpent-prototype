@@ -22,10 +22,10 @@
     {
       "region": "San Angelo, TX",
       "slug": 2014,
-      "weekEnding": "2026-12-08",
-      "pricePerCwt": 355.19,
-      "headCount": 2090,
-      "trailing12moAvg": 347.91
+      "weekEnding": "2026-12-15",
+      "pricePerCwt": 400.32,
+      "headCount": 992,
+      "trailing12moAvg": 348.32
     }
   ]
 }
