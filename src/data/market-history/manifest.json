@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "sources": {
     "usda-ks-summary": {
-      "weeks": 17,
+      "weeks": 18,
       "earliest": "2026-07-11",
-      "latest": "2026-12-05"
+      "latest": "2026-12-12"
     },
     "usda-dodge-city": {
-      "weeks": 21,
+      "weeks": 22,
       "earliest": "2026-07-15",
-      "latest": "2026-12-09"
+      "latest": "2026-12-16"
     },
     "usda-pratt": {
-      "weeks": 21,
+      "weeks": 22,
       "earliest": "2026-07-09",
-      "latest": "2026-12-10"
+      "latest": "2026-12-17"
     }
   },
   "note": "Raw text is the source of truth; JSON is a best-effort parse. See README."
