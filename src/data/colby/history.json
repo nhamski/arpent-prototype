@@ -16238,6 +16238,186 @@
           "mid": 105
         }
       ]
+    },
+    {
+      "weekEnding": "2026-12-10",
+      "prices": [
+        {
+          "category": "STRS",
+          "weight": "200-399#",
+          "low": 350,
+          "high": 465,
+          "mid": 407.5
+        },
+        {
+          "category": "STRS",
+          "weight": "400-599#",
+          "low": 355,
+          "high": 377,
+          "mid": 366
+        },
+        {
+          "category": "STRS",
+          "weight": null,
+          "low": 1000,
+          "high": 1000,
+          "mid": 1000
+        },
+        {
+          "category": "HFRS",
+          "weight": "200-399#",
+          "low": 385,
+          "high": 460,
+          "mid": 422.5
+        },
+        {
+          "category": "HFRS",
+          "weight": "400-599#",
+          "low": 320,
+          "high": 420,
+          "mid": 370
+        },
+        {
+          "category": "HFRS",
+          "weight": null,
+          "low": 1000,
+          "high": 1000,
+          "mid": 1000
+        },
+        {
+          "category": "WT COWS",
+          "weight": null,
+          "low": 95,
+          "high": 112,
+          "mid": 103.5
+        },
+        {
+          "category": "SOWS",
+          "weight": null,
+          "low": 26,
+          "high": 26,
+          "mid": 26
+        },
+        {
+          "category": "FAT HOGS",
+          "weight": "150-350#",
+          "low": 56,
+          "high": 65,
+          "mid": 60.5
+        },
+        {
+          "category": "EWES",
+          "weight": null,
+          "low": 80,
+          "high": 245,
+          "mid": 162.5
+        },
+        {
+          "category": "RAMS",
+          "weight": null,
+          "low": 135,
+          "high": 175,
+          "mid": 155
+        },
+        {
+          "category": "LAMBS",
+          "weight": "20-39#",
+          "low": 390,
+          "high": 390,
+          "mid": 390
+        },
+        {
+          "category": "LAMBS",
+          "weight": "40-59#",
+          "low": 375,
+          "high": 445,
+          "mid": 410
+        },
+        {
+          "category": "LAMBS",
+          "weight": "60-79#",
+          "low": 305,
+          "high": 380,
+          "mid": 342.5
+        },
+        {
+          "category": "LAMBS",
+          "weight": "80-99#",
+          "low": 250,
+          "high": 305,
+          "mid": 277.5
+        },
+        {
+          "category": "LAMBS",
+          "weight": "100+#",
+          "low": 230,
+          "high": 285,
+          "mid": 257.5
+        },
+        {
+          "category": "BILLIES",
+          "weight": null,
+          "low": 200,
+          "high": 245,
+          "mid": 222.5
+        },
+        {
+          "category": "NANNIES",
+          "weight": null,
+          "low": 130,
+          "high": 225,
+          "mid": 177.5
+        },
+        {
+          "category": "KID GOATS",
+          "weight": "20-39#",
+          "low": 385,
+          "high": 490,
+          "mid": 437.5
+        },
+        {
+          "category": "KID GOATS",
+          "weight": "40-59#",
+          "low": 340,
+          "high": 472,
+          "mid": 406
+        },
+        {
+          "category": "KID GOATS",
+          "weight": "60-79#",
+          "low": 250,
+          "high": 410,
+          "mid": 330
+        },
+        {
+          "category": "KID GOATS",
+          "weight": "80-99#",
+          "low": 235,
+          "high": 335,
+          "mid": 285
+        },
+        {
+          "category": "KID GOATS",
+          "weight": "100+#",
+          "low": 260,
+          "high": 317,
+          "mid": 288.5
+        },
+        {
+          "category": "BRED COWS",
+          "weight": null,
+          "low": 2100,
+          "high": 2700,
+          "mid": 2400
+        },
+        {
+          "category": "SHEEP FAMILIES",
+          "weight": null,
+          "low": 140,
+          "high": 140,
+          "mid": 140
+        }
+      ]
     }
   ]
 }

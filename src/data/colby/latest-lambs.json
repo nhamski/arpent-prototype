@@ -1,63 +1,63 @@
 {
   "source": "Colby Livestock Auction — operator-maintained weekly report",
-  "weekEnding": "2026-12-03",
-  "yearAgoTarget": "2025-12-03",
+  "weekEnding": "2026-12-10",
+  "yearAgoTarget": "2025-12-10",
   "unit": "$/cwt (range)",
   "lambs": [
     {
-      "low": 480,
-      "high": 480,
-      "mid": 480,
+      "low": 390,
+      "high": 390,
+      "mid": 390,
       "weight": "20-39#",
-      "yearAgoMid": 415,
-      "changePct": 15.7
+      "yearAgoMid": 371,
+      "changePct": 5.1
     },
     {
-      "low": 355,
+      "low": 375,
       "high": 445,
-      "mid": 400,
+      "mid": 410,
       "weight": "40-59#",
-      "yearAgoMid": 398.5,
-      "changePct": 0.4
+      "yearAgoMid": 340,
+      "changePct": 20.6
     },
     {
-      "low": 300,
-      "high": 430,
-      "mid": 365,
+      "low": 305,
+      "high": 380,
+      "mid": 342.5,
       "weight": "60-79#",
-      "yearAgoMid": 353.5,
-      "changePct": 3.3
+      "yearAgoMid": 305,
+      "changePct": 12.3
     },
     {
-      "low": 255,
-      "high": 340,
-      "mid": 297.5,
+      "low": 250,
+      "high": 305,
+      "mid": 277.5,
       "weight": "80-99#",
-      "yearAgoMid": 225,
-      "changePct": 32.2
+      "yearAgoMid": 277.5,
+      "changePct": 0
     },
     {
-      "low": 255,
-      "high": 312,
-      "mid": 283.5,
+      "low": 230,
+      "high": 285,
+      "mid": 257.5,
       "weight": "100+#",
-      "yearAgoMid": 241,
-      "changePct": 17.6
+      "yearAgoMid": 220,
+      "changePct": 17
     }
   ],
   "ewes": {
-    "low": 100,
-    "high": 260,
-    "mid": 180,
-    "yearAgoMid": 120,
-    "changePct": 50
+    "low": 80,
+    "high": 245,
+    "mid": 162.5,
+    "yearAgoMid": 116.5,
+    "changePct": 39.5
   },
   "rams": {
-    "low": 120,
+    "low": 135,
     "high": 175,
-    "mid": 147.5,
-    "yearAgoMid": 113.5,
-    "changePct": 30
+    "mid": 155,
+    "yearAgoMid": 112.5,
+    "changePct": 37.8
   },
   "slaughter12mo": {
     "weight": "100+#",
@@ -108,7 +108,7 @@
       },
       {
         "label": "Dec",
-        "avg": 283.5
+        "avg": 270.5
       }
     ]
   }
